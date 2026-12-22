@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Twiddle: turn the knob until Jira makes sense</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#eaf3fb);--soft:light-dark(#eaf6fd,#12263c);--blue:light-dark(#4fb3e8,#12527c);--hot:#ff7a1a;--link:light-dark(#0b5f96,#8fd0f7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0 0 14px}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,34px)}
+section,header{padding:44px 16px}.in{max-width:900px;margin:0 auto}
+p,li{max-width:68ch}a{color:var(--link)}li{margin-bottom:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>header{background:var(--blue)}header .in{display:flex;flex-wrap:wrap;gap:28px;align-items:center}header img{width:200px;height:200px}header div div{flex:1 1 320px}nav a{color:inherit;font-weight:600;display:inline-block;padding:10px 18px 10px 0}</style>
+<header><div class="in">
+<img src="level-1.png" alt="Twiddle, a round blue knob with wide eyes" width="200" height="200">
+<div><h1>Twiddle with it until Jira makes sense</h1><p>Twiddle is a knob for Jira. It tells you why your work is stuck, in words anyone can follow.</p>
+<nav><a href="https://www.youtube.com/watch?v=p8aL1Dd7aa4">Watch the demo</a><a href="#start">Get started</a><a href="#ask">What to ask</a><a href="#privacy">Privacy</a><a href="#contact">Get help</a><a href="https://github.com/gitspoked/twiddle">See the code</a></nav></div>
+</div></header>
+<section id="start"><div class="in"><h2>Get started in a minute</h2>
+<ol>
+<li>In Jira, click <b>Ask Rovo</b> and choose the <b>Twiddle</b> agent.</li>
+<li>Type <b>Make me some practice jobs in ABC</b>, using your own project key. Say yes, then press <b>Confirm selected</b>.</li>
+<li>Open the job called <b>Build the checkout page</b>.</li>
+<li>Click the <b>Apps</b> button near its title and choose <b>Twiddle</b>.</li>
+<li>Turn the knob from <b>Huh?</b> to <b>Receipts</b>. The facts stay the same and the words change.</li>
+</ol></div></section>
+<style>#ask{background:var(--soft)}</style>
+<section id="ask"><div class="in"><h2>Things to ask in chat</h2>
+<ul>
+<li>What is stuck?</li>
+<li>What is really blocking ABC-12?</li>
+<li>What is a sprint?</li>
+<li>I'm stuck, what do I do now?</li>
+<li>Explain this code. (Paste a few lines.)</li>
+<li>Simpler, please. Or: level 5.</li>
+</ul>
+<p>Rovo writes the chat answers, so check anything important. The knob on a Jira job uses no AI.</p></div></section>
+<section id="privacy"><div class="in"><h2>Privacy policy</h2>
+<p>Last updated December 22, 2026. Twiddle is made by Ambient Intelligence Technologies.</p>
+<ul>
+<li><b>What it reads:</b> job titles, statuses, priorities, due dates, update times, links between jobs, and the names of people assigned. To make practice jobs, it also reads your project's job types, link types and workflow steps.</li>
+<li><b>Whose permissions it uses:</b> yours. Twiddle can't show you anything you couldn't already see in Jira.</li>
+<li><b>What it saves:</b> nothing in its own storage. Comments and practice jobs you approve are saved in your Jira, like any others.</li>
+<li><b>Where it runs:</b> on Atlassian's own systems. Twiddle sends nothing to servers of ours.</li>
+<li><b>Chat:</b> when you use Rovo Chat, Atlassian's Rovo processes your messages, any code you paste, and the facts Twiddle looks up.</li>
+<li><b>Other AI apps:</b> if your admin turns on MCP access and you connect an AI app, that app receives the facts you ask Twiddle for. Its own privacy policy then applies.</li>
+<li><b>Error logs:</b> if something fails, Atlassian keeps a short technical log that we can read to fix the problem. It can include a project or job key, but not job titles, comments or people's names. Your admin can turn off log sharing.</li>
+<li><b>Ads and tracking:</b> none. We don't sell data.</li>
+</ul>
+<p>To stop Twiddle using your data, ask your Jira admin to uninstall it.</p></div></section>
+<style>#contact{background:var(--ink);color:var(--bg)}#contact .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center}#contact img{width:120px;height:120px}#contact b{color:var(--hot)}</style>
+<section id="contact"><div class="in"><img src="level-5.png" alt="Twiddle wearing glasses" width="120" height="120"><div><h2>Get help</h2><p>Email <b>mk@ntele.net</b>. No question is too basic.</p></div></div></section>
+</body>
+</html>
